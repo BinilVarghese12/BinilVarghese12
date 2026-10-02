@@ -1,3 +1,2 @@
-## Hi there 👋
 
-I am an aspiring cybersecurity professional with strong programming skills, excellent time management, and a deep sense of responsibility. I am passionate about securing digital systems and protecting sensitive data in an era where virtual threats can have greater impact than physical ones. I’m particularly interested in contributing to organizations that prioritize robust digital defense, and I aim to develop my skills further through a cybersecurity degree apprenticeship. With a commitment to constant growth and integrity, I’m excited to support the evolving security needs of the digital world.
+I'm a Computer Science student at  Uiversity , interested in AI, machine learning and software engineering.Alongside my degree, I’m developing my Python skills and building projects to put what I learn into practice.
