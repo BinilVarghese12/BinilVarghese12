@@ -1,10 +1,9 @@
 <div align="center">
-  <img width="100%" alt="Binil Varghese" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:7C3AED&height=220&section=header&text=BINIL%20VARGHESE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />
+  <img width="100%" alt="Binil Varghese" src="https://capsule-render.vercel.app/api?type=rect&color=0:100B25,50:392069,100:AF267E&height=160&text=BINIL%20VARGHESE&fontSize=45&fontColor=F5D0FE" />
 
-  <img alt="Computer Science, Software Engineering, AI and Cloud" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Computer+Science+%40+Manchester;Software+Engineering;AI+%2F+Machine+Learning;Cloud+%26+Systems;Learning+Something+New+Every+Day" />
+  <img alt="Computer Science at Manchester" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=13&duration=3500&pause=1000&color=F472B6&center=true&vCenter=true&width=700&lines=SYSTEM+ONLINE;CS+%40+MANCHESTER;BUILDING+SOFTWARE;EXPLORING+AI+%26+CLOUD" />
 
-  <a href="https://uk.linkedin.com/in/binil-varghese-2b0487304"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge" /></a>
-  <img alt="Currently building" src="https://img.shields.io/badge/STATUS-BUILDING-7C3AED?style=for-the-badge" />
+  <a href="https://uk.linkedin.com/in/binil-varghese-2b0487304"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT-LinkedIn-DB2777?style=for-the-badge" /></a>
 </div>
 
 ## About me
@@ -20,12 +19,9 @@ I'm a first-year Computer Science student interested in building useful software
 | [Crowd Flow Simulation](https://github.com/BinilVarghese12/simulating_crowd_flow) | Browser-based simulation experiment using JavaScript. |
 | [Linear Regression](https://github.com/BinilVarghese12/Linear-Regression) | Exploring machine learning fundamentals with Python. |
 
-## Developer activity
+## ▸ Activity log
 
-[![GitHub Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BinilVarghese12&bg_color=0D1117&color=93C5FD&line=6366F1&point=FFFFFF&area=true&hide_border=true&radius=12)](https://github.com/BinilVarghese12)
-
-<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0F172A&height=90&section=footer" />
-
+![GitHub Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BinilVarghese12&bg_color=100B25&color=F472B6&line=22D3EE&point=F472B6&area=true&area_color=7C3AED&hide_border=true&radius=6)
 ## Technologies I've worked with
 
 <p>
