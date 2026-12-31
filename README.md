@@ -21,7 +21,7 @@ I'm a first-year Computer Science student interested in building useful software
 
 ## ▸ Activity log
 
-![GitHub Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BinilVarghese12&bg_color=100B25&color=F472B6&line=22D3EE&point=F472B6&area=true&area_color=7C3AED&hide_border=true&radius=6)
+![GitHub Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=BinilVarghese12&bg_color=100B25&color=F472B6&line=22D3EE&point=F472B6&area=true&area_color=7C3AED&hide_border=true&radius=5)
 ## Technologies I've worked with
 
 <p>
